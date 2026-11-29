@@ -10,7 +10,7 @@ public class Main
 
         System.out.println("What is your name? ");
         String name = scanner.nextLine();
-
+        // this says hello
         System.out.println("Hello " + name);
     }
 }
